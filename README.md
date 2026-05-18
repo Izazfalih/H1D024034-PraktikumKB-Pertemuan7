@@ -55,6 +55,14 @@ Dense(3, Softmax)  ← Output: 3 kelas
 | **Loss** | 0.0648 |
 | Prediksi Benar | 29 / 30 sampel |
 
+### Kurva Training (Loss & Accuracy)
+
+![Training Curve](training_curve.png)
+
+### Confusion Matrix
+
+![Confusion Matrix](confusion_matrix.png)
+
 ---
 
 ## Struktur File
